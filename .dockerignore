@@ -1,0 +1,56 @@
+# Docker build context ignore rules for IDGuard
+# Ensures build context remains clean, fast, and secret-free
+
+# Version control
+.git
+.gitignore
+.dockerignore
+
+# Virtual environments & local dependencies
+.venv/
+backend/.venv/
+env/
+venv/
+node_modules/
+frontend/node_modules/
+
+# Local configuration & environment variables
+*.env
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Python caches and compiler outputs
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Persistent and local runtime storage (mounted via volume)
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Local database exports and tests
+database/exports/
+*.sqlite3
+*.db
+*.sql.gz
+
+# Frontend intermediate build artifacts
+frontend/dist/
+frontend/.vite/
+
+# Documentation screenshots
+docs/screenshots/
+docs/screenshots/m17_1/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

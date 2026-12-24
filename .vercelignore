@@ -1,0 +1,17 @@
+backend
+database
+docs
+.pytest_cache
+tests
+scripts
+Dockerfile
+.dockerignore
+netlify.toml
+wsgi.py
+*.py
+*.pyc
+*.ini
+*.onnx
+.env*
+!.env.example
+

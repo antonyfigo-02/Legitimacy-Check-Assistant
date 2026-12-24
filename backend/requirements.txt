@@ -1,0 +1,27 @@
+# IDGuard Backend Core Dependencies
+Flask>=3.0.0,<4.0.0
+flask-cors>=4.0.0,<6.0.0
+flask-limiter>=3.8.0,<5.0.0
+redis>=5.0.0
+python-dotenv>=1.0.0,<2.0.0
+PyMySQL>=1.1.0,<2.0.0
+cryptography>=43.0.0
+argon2-cffi>=23.1.0
+pillow>=11.0.0
+pypdf>=5.0.0
+reportlab>=5.0.0
+pytesseract>=0.3.10
+pypdfium2>=4.0.0
+
+# Module 01, 02 & 03 Computer Vision & Biometric Engines
+opencv-python-headless>=5.0.0
+numpy>=2.0.0
+onnxruntime>=1.20.0
+tzdata>=2024.1
+
+# Production WSGI Server
+gunicorn>=22.0.0; sys_platform != 'win32'
+waitress>=3.0.0; sys_platform == 'win32'
+
+# Machine Learning Anomaly Detection
+scikit-learn>=1.5.0
